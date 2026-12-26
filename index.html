@@ -12,6 +12,13 @@
     <div id="display" class="display" aria-live="polite">0</div>
 
     <div class="keypad">
+        <section class="history-box" aria-label="Riwayat perhitungan">
+      <div class="history-header">
+        <h2>Riwayat</h2>
+        <button type="button" id="clear-history" class="history-clear">Hapus</button>
+      </div>
+      <ul id="history-list" class="history-list"></ul>
+    </section>
       <button type="button" data-action="clear" class="key key-muted">C</button>
       <button type="button" data-action="delete" class="key key-muted">DEL</button>
       <button type="button" data-value="%" class="key key-op">%</button>
@@ -37,7 +44,23 @@
       <button type="button" data-action="equals" class="key key-eq">=</button>
     </div>
   </main>
-
+<section class="projects-section" aria-label="Mini Projects">
+  <h2>Mini Projects</h2>
+  <div class="project-grid">
+    <article class="project-card">
+      <h3>Mini Calculator</h3>
+      <p>Kalkulator web dengan dukungan keyboard fisik dan riwayat perhitungan tersimpan di <code>localStorage</code>.</p>
+      <div class="project-links">
+        <a href="https://username.github.io/mini-calculator/" target="_blank" rel="noopener noreferrer" class="project-link">
+          Live Demo ↗
+        </a>
+        <a href="https://github.com/username/mini-calculator" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">
+          Source Code
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
   <script src="script.js"></script>
 </body>
 </html>
